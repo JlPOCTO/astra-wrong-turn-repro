@@ -1,0 +1,10 @@
+{
+  "case": "v51s42",
+  "task": "word",
+  "model": "gpt-6.3-astra",
+  "sha256": "ad7c89b46bc4fe5c6f0254ee8462b9bf3e479e054fb39c2d1942fb8f391ebffb",
+  "tokens": 175414,
+  "cached": 0,
+  "out": 28,
+  "text": "МАНДАРИН"
+}
